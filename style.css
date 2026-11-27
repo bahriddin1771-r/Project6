@@ -233,6 +233,7 @@ header {
 .section5 {
     max-width: 1200px;
     margin: auto;
+    padding-bottom: 160px;
 
     display: flex;
     justify-content: center;
@@ -278,3 +279,32 @@ header {
 }
 
 
+footer {
+    max-width: 1200px;
+    margin: auto;
+    background-color: #69B99D;
+    padding: 50px 160px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.left6 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.left6 p {
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
+    margin-top: -10px;
+}
+.right6 {
+    display: flex;
+    gap: 30px;
+}
+.right6 i {
+    color: white;
+    font-size: 25px;
+}
