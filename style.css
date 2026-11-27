@@ -1,0 +1,21 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "DM Sans", sans-serif;
+}
+header {
+    max-width: 1200px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 168px;
+    align-items: center;
+    border-bottom: 1px solid rgb(177, 177, 177);
+}
+.right1 {
+    display: flex;
+    gap: 30px;
+}
+
+
