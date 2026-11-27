@@ -18,6 +18,15 @@ header {
     display: flex;
     gap: 30px;
 }
+.xat {
+    max-width: 40px;
+    margin: auto;
+    height: 1px;
+    background-color: #69B99D;
+    position: relative;
+    left: 186px;
+    bottom: 2px;
+}
 
 
 .section1 {
